@@ -1,0 +1,3 @@
+#!/bin/sh
+# Barra o commit se algo fora da lista permitida estiver preparado.
+exec pwsh -NoProfile -File scripts/verificar.ps1 </dev/null

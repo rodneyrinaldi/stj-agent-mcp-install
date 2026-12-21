@@ -1,0 +1,154 @@
+LICENÇA DE USO DE SOFTWARE — TODOS OS DIREITOS RESERVADOS
+
+stj-mcp — servidor MCP de consulta à base local de julgados do STJ
+Copyright (c) 2026 Rodney Rinaldi. Todos os direitos reservados.
+
+1. TITULARIDADE E FUNDAMENTO LEGAL
+
+1.1. O stj-mcp — código-fonte, código-objeto (executável), scripts de
+instalação e empacotamento, documentação, guia do usuário, textos, layout,
+identidade visual e demais materiais deste repositório, doravante "SOFTWARE" —
+é obra intelectual de autoria de Rodney Rinaldi ("TITULAR"), que detém sobre
+ele, com exclusividade, os direitos morais e patrimoniais de autor.
+
+1.2. O SOFTWARE é protegido pela Lei nº 9.609/1998 (Lei do Software), pela Lei
+nº 9.610/1998 (Lei de Direitos Autorais), aplicada subsidiariamente
+conforme o art. 2º da Lei nº 9.609/1998, e pelos tratados internacionais de
+que o Brasil é parte, em especial a Convenção de Berna e o Acordo TRIPS.
+
+1.3. A proteção independe de registro (art. 2º, § 3º, da Lei nº 9.609/1998 e
+art. 18 da Lei nº 9.610/1998) e vigora por 50 (cinquenta) anos contados de 1º
+de janeiro do ano seguinte ao da publicação ou, na falta desta, da criação
+(art. 2º, § 2º, da Lei nº 9.609/1998).
+
+1.4. O histórico de versões deste repositório, com datas e autoria de cada
+alteração, constitui meio de prova da autoria e da anterioridade da criação.
+
+2. NENHUMA CESSÃO DE DIREITOS
+
+2.1. Esta licença não transfere ao usuário a titularidade de nenhum direito
+sobre o SOFTWARE. Todo direito não concedido expressamente neste documento
+fica reservado ao TITULAR.
+
+2.2. Os negócios jurídicos relativos a direitos autorais interpretam-se
+restritivamente (art. 4º da Lei nº 9.610/1998). Nenhuma autorização se
+presume, se deduz do silêncio, da tolerância ou do acesso ao repositório, nem
+se estende a modalidade de uso não prevista expressamente (arts. 29 e 31 da
+Lei nº 9.610/1998).
+
+3. USO PERMITIDO
+
+3.1. A pessoa a quem o TITULAR entregar o SOFTWARE, ou der acesso a ele, está
+autorizada, de forma pessoal, gratuita, não exclusiva, intransferível e
+revogável, a:
+
+   a) instalar e executar o SOFTWARE em computadores sob seu controle, para
+      consultar a base de julgados por meio do Claude ou da interface de
+      linha de comando, em suas próprias atividades;
+   b) fazer uma cópia de salvaguarda (backup), nos termos do art. 6º, I, da
+      Lei nº 9.609/1998.
+
+3.2. Quem recebeu acesso ao código-fonte para colaborar com o TITULAR pode
+alterá-lo apenas no repositório indicado pelo TITULAR e dentro do escopo da
+colaboração autorizada. As contribuições enviadas passam a integrar o
+SOFTWARE e ficam sujeitas a esta licença, salvo acordo escrito em contrário.
+
+4. CONDUTAS PROIBIDAS
+
+Sem autorização prévia e expressa, por escrito, do TITULAR, é proibido:
+
+   a) copiar, reproduzir, publicar, distribuir, vender, alugar, emprestar,
+      sublicenciar ou disponibilizar o SOFTWARE, no todo ou em parte, a
+      terceiros, por qualquer meio, inclusive pela internet, por repositório
+      público, por loja de aplicativos ou como serviço hospedado;
+   b) modificar, traduzir, adaptar o SOFTWARE ou criar obras derivadas dele,
+      ressalvado o item 3.2;
+   c) fazer engenharia reversa, descompilar ou desmontar o código-objeto,
+      salvo nos limites em que a lei expressamente o permita;
+   d) remover, ocultar ou alterar avisos de autoria, de direitos autorais, de
+      marca ou desta licença;
+   e) atribuir a si ou a terceiro a autoria do SOFTWARE ou de parte dele, ou
+      apresentá-lo, ou obra derivada dele, como criação própria;
+   f) usar o nome do SOFTWARE ou do TITULAR para promover produto ou serviço
+      sem autorização;
+   g) usar o SOFTWARE para desenvolver produto concorrente.
+
+5. DIREITOS MORAIS DO AUTOR
+
+São assegurados ao TITULAR, de forma inalienável e irrenunciável (arts. 24 e
+27 da Lei nº 9.610/1998, e art. 2º, § 1º, da Lei nº 9.609/1998), o direito de
+reivindicar a paternidade do SOFTWARE a qualquer tempo e o direito de se opor
+a alterações não autorizadas que impliquem deformação, mutilação ou
+modificação que prejudique sua honra ou reputação.
+
+6. CONTEÚDO DE TERCEIROS E COMPONENTES DE CÓDIGO ABERTO
+
+6.1. Decisões judiciais e demais atos oficiais não são objeto de proteção
+autoral (art. 8º, IV, da Lei nº 9.610/1998). Esta licença não reivindica
+direito autoral sobre o texto das ementas e decisões do Superior Tribunal de
+Justiça contidas na base de dados. A proteção recai sobre o SOFTWARE e, nos
+termos do art. 7º, XIII, da Lei nº 9.610/1998, sobre a seleção, a organização
+e a disposição da base de dados e sobre os dados derivados produzidos pelo
+ecossistema do TITULAR (classificações automáticas, vetores de embedding,
+metadados e estrutura), que não podem ser extraídos, reproduzidos ou
+redistribuídos sem autorização.
+
+6.2. O SOFTWARE utiliza componentes de código aberto de terceiros (bibliotecas
+Rust, SQLCipher, SQLite, OpenSSL, sqlite-vec e outros), que continuam
+regidos por suas próprias licenças. Esta licença não restringe os direitos
+que essas licenças concedem sobre os respectivos componentes. A relação dos
+componentes e de suas licenças está em THIRD-PARTY-NOTICES.md e deve
+acompanhar toda cópia distribuída do SOFTWARE.
+
+6.3. O stj-mcp é um projeto independente, sem vínculo com o Superior Tribunal
+de Justiça. "Claude" é marca da Anthropic; "Ollama" é marca de seus
+respectivos titulares. A menção a essas marcas serve apenas para indicar
+compatibilidade e não implica associação, patrocínio ou endosso.
+
+7. AUSÊNCIA DE GARANTIA E LIMITAÇÃO DE RESPONSABILIDADE
+
+7.1. O SOFTWARE é fornecido "no estado em que se encontra", sem garantia de
+qualquer espécie, expressa ou implícita, inclusive de adequação a uma
+finalidade específica, de funcionamento ininterrupto ou de ausência de erros,
+na máxima extensão permitida pela legislação aplicável.
+
+7.2. A base de dados tem cobertura parcial (na versão atual, apenas decisões
+de 10 a 15 de junho de cada ano), e os campos de classificação automática não
+são oficiais. O SOFTWARE é ferramenta de apoio à pesquisa e não substitui a
+consulta às fontes oficiais nem o juízo profissional. Cabe ao usuário
+conferir o inteiro teor oficial de qualquer julgado antes de utilizá-lo.
+
+7.3. Na máxima extensão permitida pela legislação aplicável, o TITULAR não
+responde por danos diretos ou indiretos, lucros cessantes, perda de dados ou
+prejuízos decorrentes do uso ou da impossibilidade de uso do SOFTWARE, nem
+por decisões tomadas com base em resultados por ele apresentados.
+
+8. VIOLAÇÃO E RESCISÃO
+
+8.1. A violação desta licença encerra automaticamente, e sem necessidade de
+aviso, a autorização concedida no item 3, devendo o infrator cessar o uso e
+destruir as cópias em seu poder.
+
+8.2. A violação dos direitos de autor de programa de computador sujeita o
+infrator às sanções civis cabíveis, inclusive indenização por perdas e danos
+e medidas de busca e apreensão e de abstenção (arts. 13 e 14 da Lei nº
+9.609/1998 e arts. 102 a 110 da Lei nº 9.610/1998), sem prejuízo das sanções
+penais previstas no art. 12 da Lei nº 9.609/1998.
+
+8.3. A tolerância do TITULAR quanto a qualquer descumprimento não constitui
+renúncia a direito nem novação.
+
+9. DISPOSIÇÕES GERAIS
+
+9.1. Esta licença é regida pelas leis da República Federativa do Brasil.
+
+9.2. Fica eleito o foro do domicílio do TITULAR para dirimir controvérsias
+decorrentes desta licença, ressalvadas as hipóteses em que a lei estabeleça
+foro diverso de forma obrigatória.
+
+9.3. Se alguma cláusula for considerada inválida ou inexequível, as demais
+permanecem em pleno vigor.
+
+9.4. Pedidos de autorização, licenciamento comercial ou outros usos devem ser
+dirigidos ao TITULAR pelos canais indicados no repositório oficial do
+projeto.

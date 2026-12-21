@@ -1,0 +1,35 @@
+name: Relatar um problema
+description: Erro ao baixar, instalar, usar ou desinstalar o stj-mcp
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Esta página é pública.** Não inclua dados de clientes, processos sigilosos, senhas nem trechos de conversas confidenciais. Falha de segurança: use a [política de segurança](https://github.com/rodneyrinaldi/stj-agent-mcp-install/security/policy).
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do stj-mcp
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Versão do Windows
+      placeholder: Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu
+      description: O que você fez, o que esperava e a mensagem de erro. Apague seu nome de usuário dos caminhos de pastas.
+    validations:
+      required: true
+  - type: checkboxes
+    id: sigilo
+    attributes:
+      label: Sigilo
+      options:
+        - label: Conferi que não há dados pessoais ou sigilosos neste relato.
+          required: true

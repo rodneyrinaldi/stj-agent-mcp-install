@@ -1,0 +1,32 @@
+# Instaladores e pacotes vão para o GitHub Releases, nunca para o histórico do git.
+*.exe
+*.msi
+*.msix
+*.msixbundle
+*.appx
+*.zip
+*.7z
+*.rar
+*.gz
+*.sha256
+*.dll
+*.pdb
+
+# Dados e segredos
+*.db
+*.db-*
+*.sqlite*
+.env*
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.log
+
+# Locais
+.claude/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

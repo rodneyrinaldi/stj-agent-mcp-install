@@ -1,0 +1,11 @@
+#!/bin/sh
+# Confere cada commit que ainda não está no GitHub: apagar um arquivo num
+# commit posterior não o tira do histórico público.
+zero=0000000000000000000000000000000000000000
+while read -r _ sha _ _; do
+  [ "$sha" = "$zero" ] && continue
+  commits=$(git rev-list "$sha" --not --remotes="$1") || exit 1
+  for c in $commits; do
+    pwsh -NoProfile -File scripts/verificar.ps1 -Ref "$c" </dev/null || exit 1
+  done
+done
