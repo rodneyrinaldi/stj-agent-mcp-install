@@ -82,13 +82,29 @@ p { margin: 0 0 1em; }
   display: inline-flex; align-items: center; gap: 10px;
   padding: 14px 24px; border-radius: 10px;
   background: #1f3a5f; color: #fff; font-weight: 600; text-decoration: none;
-  border: 1px solid #1f3a5f; transition: background .15s;
+  border: 1px solid #1f3a5f; transition: background .15s; text-align: center;
 }
 .botao:hover { background: #152a45; color: #fff; }
 .botao svg { width: 20px; height: 20px; stroke: currentColor; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .botao--secundario { background: transparent; color: var(--marca); border-color: var(--linha); }
 .botao--secundario:hover { background: var(--fundo-alt); color: var(--marca-forte); }
 .detalhes { font-size: .9rem; color: var(--texto-suave); }
+.publico { font-size: .95rem; margin-bottom: 6px; }
+.subtitulo { color: var(--texto-suave); font-size: 1.05rem; }
+
+/* Execução local */
+.local { margin-top: 28px; background: var(--superficie); border: 1px solid var(--linha); border-left: 4px solid var(--marca); border-radius: var(--raio); padding: 22px 24px; }
+.local p { margin: 0; color: var(--texto-suave); }
+
+/* Bases */
+.planos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 24px; }
+.plano { display: flex; flex-direction: column; background: var(--superficie); border: 1px solid var(--linha); border-radius: var(--raio); padding: 26px; }
+.plano--destaque { border: 2px solid var(--marca); }
+.plano ul { list-style: none; padding: 0; margin: 6px 0 24px; flex: 1; }
+.plano li { padding: 7px 0 7px 26px; position: relative; color: var(--texto-suave); border-bottom: 1px solid var(--linha); }
+.plano li:last-child { border-bottom: 0; }
+.plano li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 10px; height: 6px; border-left: 2px solid var(--destaque); border-bottom: 2px solid var(--destaque); transform: rotate(-45deg); }
+.plano .botao { align-self: flex-start; }
 
 /* Ilustração da conversa */
 .conversa { margin: 0; background: var(--superficie); border: 1px solid var(--linha); border-radius: var(--raio); box-shadow: var(--sombra); padding: 18px 20px 14px; }
@@ -154,6 +170,7 @@ details p { color: var(--texto-suave); }
   .destaque__grade { grid-template-columns: 1fr; gap: 40px; }
   .cartoes { grid-template-columns: repeat(2, 1fr); }
   .passos { grid-template-columns: 1fr; }
+  .planos { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 560px) {

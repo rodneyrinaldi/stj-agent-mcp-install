@@ -25,7 +25,7 @@
     // Só aceita um link de download deste repositório, com hash conhecido.
     if (!hash || typeof url !== "string" || url.indexOf(PREFIXO) !== 0) return;
 
-    el("baixar").href = url;
+    document.querySelectorAll("[data-download]").forEach(function (a) { a.href = url; });
     el("versao").textContent = versao;
     el("tamanho").textContent = megabytes(asset.size);
     var data = dataBr(release.published_at);
