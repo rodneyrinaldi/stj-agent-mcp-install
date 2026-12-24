@@ -43,6 +43,10 @@ altere. Ela consulta a versão mais recente no GitHub e mostra o link e o SHA-25
 dela; se a consulta falhar, mostra os dados fixos do `site/index.html`. Ao publicar
 uma versão nova, atualize esses dados fixos (versão, tamanho, data, SHA-256 e link).
 
+A imagem de prévia (`site/thumbnail.jpg`, usada ao compartilhar o link) vem de
+`scripts/thumbnail.html`. Depois de alterá-la, gere de novo com
+`.\scripts\gerar-thumbnail.ps1`.
+
 ## Se algo sair errado
 
 - **Versão com defeito:** publique outra, com número novo, e avise nas notas da

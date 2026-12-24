@@ -19,8 +19,11 @@ $permitidos = @(
     '.githooks/pre-commit', '.githooks/pre-push'
     '.github/ISSUE_TEMPLATE/problema.yml', '.github/workflows/pages.yml', '.github/workflows/verificar.yml'
     'site/estilo.css', 'site/index.html', 'site/pagina.js'
-    'scripts/publicar.ps1', 'scripts/verificar.ps1'
+    'site/thumbnail.jpg'
+    'scripts/gerar-thumbnail.ps1', 'scripts/publicar.ps1', 'scripts/thumbnail.html', 'scripts/verificar.ps1'
 )
+# Únicos binários aceitos, também sujeitos ao limite de tamanho.
+$binariosPermitidos = @('site/thumbnail.jpg')
 $padraoNotas = '^notas/v\d+\.\d+\.\d+\.md$'
 $tamanhoMaximo = 100KB
 
@@ -53,7 +56,7 @@ foreach ($linha in Invoke-Git ls-tree -r -l $arvore) {
 
 $arvoreVazia = '4b825dc642cb6eb9a060e54bf8d69288fbee4904'
 foreach ($linha in Invoke-Git diff --numstat --no-renames $arvoreVazia $arvore) {
-    if ($linha -match '^-\t-\t(.+)$') { $erros.Add("binário (ou texto fora de UTF-8): $($Matches[1])") }
+    if ($linha -match '^-\t-\t(.+)$' -and $Matches[1] -cnotin $binariosPermitidos) { $erros.Add("binário (ou texto fora de UTF-8): $($Matches[1])") }
 }
 
 foreach ($nome in $proibidos.Keys) {

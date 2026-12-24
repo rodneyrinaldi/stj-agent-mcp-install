@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!-- Fonte da imagem de prévia (site/thumbnail.jpg, 1200x630). Gere com scripts/gerar-thumbnail.ps1. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    color: #e7eaee;
+    background:
+      radial-gradient(900px 520px at 88% 8%, rgb(143 179 224 / 18%), transparent 60%),
+      linear-gradient(135deg, #152a45 0%, #101d30 55%, #0c1522 100%);
+    position: relative;
+  }
+  .faixa { position: absolute; left: 0; top: 0; bottom: 0; width: 10px; background: #d9b45f; }
+  .esquerda { position: absolute; left: 80px; top: 64px; width: 600px; }
+  .marca { display: flex; align-items: center; gap: 16px; font-size: 34px; font-weight: 700; }
+  .marca svg { width: 56px; height: 56px; }
+  .selo { margin-top: 44px; font-size: 22px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #d9b45f; }
+  h1 { margin-top: 14px; font-size: 54px; line-height: 1.08; letter-spacing: -.02em; font-weight: 800; }
+  .sub { margin-top: 22px; font-size: 25px; color: #b5c2d3; }
+  .rodape { position: absolute; left: 80px; bottom: 44px; font-size: 19px; color: #8a98ab; }
+
+  .cartao {
+    position: absolute; right: 64px; top: 128px; width: 410px;
+    background: #1c2a3d; border: 1px solid #2e4260; border-radius: 22px;
+    padding: 26px 26px 22px; box-shadow: 0 30px 60px rgb(0 0 0 / 35%);
+  }
+  .pontos { display: flex; gap: 8px; margin-bottom: 22px; }
+  .pontos i { width: 12px; height: 12px; border-radius: 50%; background: #35496a; }
+  .voce { margin-left: 44px; background: #263850; border-radius: 16px; padding: 14px 18px; font-size: 19px; line-height: 1.35; }
+  .ferr { margin: 18px 0 12px; font: 15px Consolas, monospace; color: #8fb3e0; }
+  .resp { border: 1px solid #2e4260; border-radius: 16px; padding: 16px 18px; }
+  .linha { height: 12px; border-radius: 6px; background: #34486a; margin-bottom: 10px; }
+  .cit { display: inline-block; margin: 4px 0 14px; padding: 5px 10px; border-radius: 8px; background: rgb(217 180 95 / 16%); color: #e6c67c; font-size: 15px; font-weight: 600; }
+  .gratis {
+    position: absolute; right: 64px; bottom: 44px;
+    background: #d9b45f; color: #152a45; font-size: 22px; font-weight: 700;
+    padding: 14px 26px; border-radius: 12px;
+  }
+</style>
+</head>
+<body>
+  <div class="faixa"></div>
+  <div class="esquerda">
+    <div class="marca">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#e7eaee"/><path d="M9 22h14M11 22V13m5 9V13m5 9V13M8 12l8-4 8 4z" stroke="#152a45" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+      stj-mcp
+    </div>
+    <p class="selo">Ferramenta para advogados</p>
+    <h1>Jurisprudência do STJ dentro da sua conversa com o Claude</h1>
+    <p class="sub">Busca por significado e citação pronta.</p>
+  </div>
+  <p class="rodape">Windows 10 e 11 · Claude Desktop e Claude Code · Sem vínculo com o STJ</p>
+
+  <div class="cartao" aria-hidden="true">
+    <div class="pontos"><i></i><i></i><i></i></div>
+    <p class="voce">Julgados sobre dano moral por atraso de voo</p>
+    <p class="ferr">stj-mcp · busca</p>
+    <div class="resp">
+      <div class="linha" style="width: 92%"></div>
+      <div class="linha" style="width: 70%"></div>
+      <span class="cit">REsp · Turma · Relator · Data</span>
+      <div class="linha" style="width: 86%"></div>
+      <div class="linha" style="width: 58%; margin-bottom: 0"></div>
+    </div>
+  </div>
+  <p class="gratis">Versão gratuita</p>
+</body>
+</html>
