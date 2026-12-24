@@ -36,6 +36,13 @@ comando, os hooks não rodam e só o GitHub Actions confere, depois do envio.
 
 Publicar é definitivo: os arquivos e a tag não podem mais ser trocados.
 
+## Página de download
+
+A página fica em `site/` e é publicada pelo workflow `pagina` a cada push que a
+altere. Ela consulta a versão mais recente no GitHub e mostra o link e o SHA-256
+dela; se a consulta falhar, mostra os dados fixos do `site/index.html`. Ao publicar
+uma versão nova, atualize esses dados fixos (versão, tamanho, data, SHA-256 e link).
+
 ## Se algo sair errado
 
 - **Versão com defeito:** publique outra, com número novo, e avise nas notas da
@@ -53,3 +60,4 @@ Publicar é definitivo: os arquivos e a tag não podem mais ser trocados.
 | Secret scanning e push protection | Recusa segredos conhecidos no push |
 | Relato privado de vulnerabilidade | Canal usado pelo `SECURITY.md` |
 | Actions | Só ações do GitHub, fixadas por SHA, com token de leitura |
+| GitHub Pages | Publicado só pelo workflow `pagina`, a partir do `main` |

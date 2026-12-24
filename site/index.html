@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>stj-mcp: julgados do STJ no Claude</title>
+<meta name="description" content="Baixe o stj-mcp para Windows e consulte julgados do Superior Tribunal de Justiça direto na conversa com o Claude.">
+<meta property="og:title" content="stj-mcp: julgados do STJ no Claude">
+<meta property="og:description" content="Consulte julgados do STJ direto na conversa com o Claude. Instalador gratuito para Windows.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f3a5f'/%3E%3Cpath d='M9 22h14M11 22V13m5 9V13m5 9V13M8 12l8-4 8 4z' stroke='%23fff' stroke-width='2' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+<script src="pagina.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <div class="largura topo__linha">
+    <a class="marca" href="./" aria-label="stj-mcp, início">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><path d="M9 22h14M11 22V13m5 9V13m5 9V13M8 12l8-4 8 4z"/></svg>
+      stj-mcp
+    </a>
+    <nav aria-label="Seções">
+      <a href="#instalar">Instalar</a>
+      <a href="#conferir">Conferir</a>
+      <a href="#perguntas">Dúvidas</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="destaque">
+    <div class="largura destaque__grade">
+      <div>
+        <p class="selo">Para Claude Desktop e Claude Code</p>
+        <h1>Julgados do STJ direto na conversa com o Claude</h1>
+        <p class="destaque__texto">Pergunte em português comum. O Claude consulta uma base de julgados do Superior Tribunal de Justiça instalada no seu computador e responde com a citação de cada um.</p>
+        <div class="acoes">
+          <a class="botao" id="baixar" href="https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases/download/v0.1.0/stj-mcp-setup-0.1.0.exe">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+            Baixar para Windows
+          </a>
+          <a class="botao botao--secundario" href="https://github.com/rodneyrinaldi/stj-agent-mcp-install/blob/main/GUIA-DE-INSTALACAO.md">Guia de instalação</a>
+        </div>
+        <p class="detalhes">Versão <span id="versao">0.1.0</span> · <span id="tamanho">65 MB</span> · publicada em <span id="data">24/12/2026</span> · Windows 10 e 11, 64 bits</p>
+      </div>
+
+      <figure class="conversa" aria-label="Exemplo ilustrativo de conversa">
+        <div class="conversa__barra"><span></span><span></span><span></span></div>
+        <p class="balao balao--voce">Busque no stj-mcp julgados sobre dano moral por atraso de voo.</p>
+        <p class="ferramenta">stj-mcp · busca por significado</p>
+        <div class="balao balao--claude">
+          <p>Encontrei estes julgados próximos do tema:</p>
+          <ul>
+            <li><strong>Responsabilidade da companhia aérea</strong> por atraso prolongado. <em>REsp 0.000.001 · Turma A · 2025</em></li>
+            <li><strong>Dano moral não presumido</strong>: exige prova do prejuízo. <em>AgInt no AREsp 0.000.002 · Turma B · 2024</em></li>
+          </ul>
+        </div>
+        <figcaption>Ilustração com números e órgãos fictícios.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="faixa-aviso" aria-label="Aviso">
+    <div class="largura">
+      <p><strong>Projeto independente, sem vínculo com o Superior Tribunal de Justiça.</strong> A base é um recorte da jurisprudência, não o acervo completo. Confira sempre o texto oficial antes de citar uma decisão.</p>
+    </div>
+  </section>
+
+  <section class="secao largura" aria-labelledby="t-recursos">
+    <h2 id="t-recursos">O que ele faz</h2>
+    <div class="cartoes">
+      <article class="cartao">
+        <h3>Busca por significado</h3>
+        <p>Encontra julgados pelo sentido da pergunta, mesmo que a ementa use outras palavras.</p>
+      </article>
+      <article class="cartao">
+        <h3>Os dois lados</h3>
+        <p>Traz um precedente favorável e um desfavorável sobre o mesmo tema.</p>
+      </article>
+      <article class="cartao">
+        <h3>Filtros exatos</h3>
+        <p>Órgão julgador, classe, tema, ano, relator, resultado ou trecho da ementa.</p>
+      </article>
+      <article class="cartao">
+        <h3>Citação pronta</h3>
+        <p>Todo julgado vem com a citação, e a íntegra da decisão está a um pedido.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="secao secao--alternada" id="instalar" aria-labelledby="t-instalar">
+    <div class="largura">
+      <h2 id="t-instalar">Instale em três passos</h2>
+      <ol class="passos">
+        <li>
+          <h3>Baixe e confira</h3>
+          <p>Baixe o instalador nesta página e <a href="#conferir">confira o código SHA-256</a>.</p>
+        </li>
+        <li>
+          <h3>Siga o assistente</h3>
+          <p>Dê dois cliques no arquivo. Não é preciso ser administrador. O modelo de busca (cerca de 1,2 GB) é baixado uma vez.</p>
+        </li>
+        <li>
+          <h3>Reabra o Claude</h3>
+          <p>Feche o Claude por completo, inclusive pelo ícone perto do relógio, e abra de novo. Pergunte: <q>Qual o status do stj-mcp?</q></p>
+        </li>
+      </ol>
+
+      <div class="requisitos">
+        <h3>Você vai precisar de</h3>
+        <ul>
+          <li>Windows 10 ou 11, 64 bits</li>
+          <li>Claude Desktop ou Claude Code</li>
+          <li>Cerca de 1,5 GB livres em disco</li>
+          <li>Internet durante a instalação</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao largura" id="conferir" aria-labelledby="t-conferir">
+    <h2 id="t-conferir">Confira o arquivo antes de abrir</h2>
+    <p>O código abaixo identifica o instalador oficial. No PowerShell, na pasta do download, calcule o código do arquivo e compare:</p>
+    <pre class="comando"><code id="comando">Get-FileHash .\stj-mcp-setup-0.1.0.exe</code></pre>
+    <div class="hash">
+      <span class="hash__rotulo">SHA-256</span>
+      <code id="sha256">4ad39586166afbc6764c3289b27c28b0939255edfb3b01b6b98a6fe2bb4a9ca4</code>
+      <button type="button" class="copiar" id="copiar" hidden>Copiar</button>
+    </div>
+    <p class="nota">Maiúsculas e minúsculas não importam. <strong>Se o código for diferente, não abra o arquivo.</strong> O download vem sempre do GitHub, onde cada versão publicada fica bloqueada contra alterações.</p>
+  </section>
+
+  <section class="secao secao--alternada" id="perguntas" aria-labelledby="t-perguntas">
+    <div class="largura estreito">
+      <h2 id="t-perguntas">Dúvidas frequentes</h2>
+
+      <details>
+        <summary>O Windows mostrou “O Windows protegeu o computador”. E agora?</summary>
+        <p>O aviso aparece com programas sem assinatura digital; as <a href="https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases">notas da versão</a> informam se ela tem assinatura. Depois de conferir o código SHA-256, clique em <strong>Mais informações</strong> e em <strong>Executar assim mesmo</strong>.</p>
+      </details>
+
+      <details>
+        <summary>O que vem no instalador?</summary>
+        <p>O programa e uma base reduzida de julgados, a versão de degustação, para experimentar. Assinantes recebem à parte uma base completa, identificada com o nome e a OAB do titular.</p>
+      </details>
+
+      <details>
+        <summary>Os meus dados saem do computador?</summary>
+        <p>A base e a busca ficam no seu computador. A sua pergunta e os julgados encontrados passam pela conversa com o Claude, processada pela Anthropic, como qualquer conversa. Não inclua dados sigilosos que você não enviaria ao Claude.</p>
+      </details>
+
+      <details>
+        <summary>Funciona no Mac ou no Linux?</summary>
+        <p>Ainda não. O instalador é só para Windows 10 e 11, de 64 bits.</p>
+      </details>
+
+      <details>
+        <summary>Como atualizo ou desinstalo?</summary>
+        <p>Para atualizar, baixe a versão nova e instale por cima; a base instalada é mantida. Para desinstalar: Configurações do Windows → Aplicativos → Aplicativos instalados → stj-mcp → Desinstalar.</p>
+      </details>
+
+      <details>
+        <summary>Encontrei um problema. Onde relato?</summary>
+        <p><a href="https://github.com/rodneyrinaldi/stj-agent-mcp-install/issues/new/choose">Abra um relato</a>. A página é pública: não inclua dados de clientes nem de processos sigilosos. Falha de segurança: use a <a href="https://github.com/rodneyrinaldi/stj-agent-mcp-install/security/policy">política de segurança</a>, que tem um canal privado.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="largura rodape__grade">
+    <p>© 2026 Rodney Rinaldi. Todos os direitos reservados. Uso nos termos da <a href="https://github.com/rodneyrinaldi/stj-agent-mcp-install/blob/main/LICENSE">licença</a>.</p>
+    <p><a href="https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases">Todas as versões</a> · <a href="https://github.com/rodneyrinaldi/stj-agent-mcp-install">Repositório</a> · <a href="https://github.com/rodneyrinaldi/stj-agent-mcp-install/security/policy">Segurança</a></p>
+    <p class="rodape__menor">Sem vínculo com o Superior Tribunal de Justiça. “Claude” é marca da Anthropic, citada só para indicar compatibilidade.</p>
+  </div>
+</footer>
+</body>
+</html>

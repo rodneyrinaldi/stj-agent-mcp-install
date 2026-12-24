@@ -6,7 +6,7 @@ O stj-mcp conecta o Claude Desktop e o Claude Code a uma base local de julgados
 do STJ, instalada no seu computador. Você pergunta em português comum, e o Claude
 busca os julgados e responde com a citação de cada um.
 
-**[Baixar para Windows](https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases)** ·
+**[Baixar para Windows](https://rodneyrinaldi.github.io/stj-agent-mcp-install/)** ·
 [Instalar](#instalação) ·
 [Guia de instalação](GUIA-DE-INSTALACAO.md) ·
 [Como usar](#como-usar) ·
@@ -43,8 +43,8 @@ O instalador inclui uma base reduzida, para experimentar.
 
 ## Instalação
 
-1. Na página de [versões](https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases),
-   baixe o `stj-mcp-setup-<versão>.exe` mais recente.
+1. Na [página de download](https://rodneyrinaldi.github.io/stj-agent-mcp-install/), baixe o instalador. Todas as versões ficam
+   na página de [versões](https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases).
 2. [Confira o arquivo](#conferir-o-arquivo).
 3. Dê dois cliques nele e siga o assistente. Não é preciso ser administrador.
 4. Feche o Claude por completo, inclusive pelo ícone perto do relógio, e abra de novo.
@@ -56,7 +56,7 @@ mantida.
 
 ### Conferir o arquivo
 
-Baixe o instalador somente deste repositório. No PowerShell, na pasta do download:
+Baixe o instalador somente da página de download ou deste repositório. No PowerShell, na pasta do download:
 
 ```powershell
 Get-FileHash .\stj-mcp-setup-<versão>.exe

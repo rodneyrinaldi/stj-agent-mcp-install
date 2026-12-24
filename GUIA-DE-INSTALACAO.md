@@ -21,7 +21,7 @@ O instalador já traz uma base reduzida, para você experimentar. Uma base compl
 
 ## Baixar o instalador e conferir o arquivo
 
-Baixe o instalador somente da página oficial de [versões do stj-mcp](https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases). Qualquer outro endereço não é oficial.
+Baixe o instalador somente da [página de download do stj-mcp](https://rodneyrinaldi.github.io/stj-agent-mcp-install/) ou da página de [versões](https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases). Qualquer outro endereço não é oficial.
 
 1. Na página, abra a versão mais recente e baixe o arquivo `stj-mcp-setup-<versão>.exe`.
 2. Anote o código SHA-256 que aparece nas notas da mesma versão.

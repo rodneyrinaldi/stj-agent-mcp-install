@@ -14,7 +14,7 @@ Só a versão mais recente recebe correções.
 
 ## Arquivo suspeito
 
-O único local oficial de download é a página de
-[versões](https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases) deste
-repositório. Se o SHA-256 não corresponder ao das notas, não execute o arquivo e
+Os únicos locais oficiais de download são a [página do stj-mcp](https://rodneyrinaldi.github.io/stj-agent-mcp-install/) e a
+página de [versões](https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases)
+deste repositório. Os dois entregam o mesmo arquivo, hospedado no GitHub. Se o SHA-256 não corresponder ao das notas, não execute o arquivo e
 relate pelo canal acima.
