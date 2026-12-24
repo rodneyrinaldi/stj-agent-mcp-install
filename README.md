@@ -8,6 +8,7 @@ busca os julgados e responde com a citação de cada um.
 
 **[Baixar para Windows](https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases)** ·
 [Instalar](#instalação) ·
+[Guia de instalação](GUIA-DE-INSTALACAO.md) ·
 [Como usar](#como-usar) ·
 [Problemas comuns](#problemas-comuns) ·
 [Ajuda](#ajuda)

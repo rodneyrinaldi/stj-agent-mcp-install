@@ -15,7 +15,7 @@ $ErrorActionPreference = 'Stop'
 Set-Location (Split-Path $PSScriptRoot -Parent)
 
 $permitidos = @(
-    '.gitattributes', '.gitignore', 'CLAUDE.md', 'LICENSE', 'PUBLICAR.md', 'README.md', 'SECURITY.md'
+    '.gitattributes', '.gitignore', 'CLAUDE.md', 'GUIA-DE-INSTALACAO.md', 'LICENSE', 'PUBLICAR.md', 'README.md', 'SECURITY.md'
     '.githooks/pre-commit', '.githooks/pre-push'
     '.github/ISSUE_TEMPLATE/problema.yml', '.github/workflows/verificar.yml'
     'scripts/publicar.ps1', 'scripts/verificar.ps1'
