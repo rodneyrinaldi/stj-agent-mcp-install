@@ -65,6 +65,11 @@ Get-FileHash .\stj-mcp-setup-<versão>.exe
 O resultado deve ser igual ao SHA-256 das notas da versão; maiúsculas e minúsculas
 não importam. **Se for diferente, não execute o arquivo.**
 
+Se o navegador avisar que o arquivo não é baixado com frequência, o download fica
+pausado: no Chrome ou no Edge, abra os downloads com **Ctrl+J** e escolha
+**Manter** (no Edge, pelo menu de três pontos ao lado do arquivo). O passo a passo
+está no [guia de instalação](GUIA-DE-INSTALACAO.md#baixar-o-instalador-e-conferir-o-arquivo).
+
 Se a versão não tiver assinatura digital, o que as notas informam, o Windows pode
 mostrar "O Windows protegeu o computador". Com o SHA-256 conferido, clique em
 **Mais informações** e em **Executar assim mesmo**.

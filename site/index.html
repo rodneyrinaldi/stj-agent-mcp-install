@@ -143,7 +143,7 @@
       <ol class="passos">
         <li>
           <h3>Baixe e confira</h3>
-          <p>Baixe o instalador nesta página e <a href="#conferir">confira o código SHA-256</a>.</p>
+          <p>Baixe o instalador nesta página. Se o navegador pausar o download, <a href="#navegador">confirme que quer manter o arquivo</a>. Depois, <a href="#conferir">confira o código SHA-256</a>.</p>
         </li>
         <li>
           <h3>Siga o assistente</h3>
@@ -183,6 +183,16 @@
   <section class="secao" id="perguntas" aria-labelledby="t-perguntas">
     <div class="largura estreito">
       <h2 id="t-perguntas">Dúvidas frequentes</h2>
+
+      <details id="navegador">
+        <summary>O navegador pausou o download ou disse que o arquivo pode ser perigoso</summary>
+        <p>Navegadores fazem isso com programas que ainda são pouco baixados. O download fica pausado até você confirmar, e o arquivo aparece na pasta Downloads com um nome provisório, como <code>Não confirmado 123456.crdownload</code>.</p>
+        <ul>
+          <li><strong>Chrome:</strong> abra os downloads com <kbd>Ctrl</kbd>+<kbd>J</kbd> e, no stj-mcp, clique em <strong>Manter</strong>. Se aparecer, clique também em <strong>Manter assim mesmo</strong>.</li>
+          <li><strong>Edge:</strong> abra os downloads com <kbd>Ctrl</kbd>+<kbd>J</kbd>, clique nos três pontos ao lado do stj-mcp e escolha <strong>Manter</strong>. Se aparecer, clique em <strong>Mostrar mais</strong> e em <strong>Manter assim mesmo</strong>.</li>
+        </ul>
+        <p>Em seguida, <a href="#conferir">confira o código SHA-256</a> do arquivo antes de abri-lo.</p>
+      </details>
 
       <details>
         <summary>O Windows mostrou “O Windows protegeu o computador”. E agora?</summary>

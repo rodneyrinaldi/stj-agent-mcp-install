@@ -24,9 +24,14 @@ O instalador já traz uma base reduzida, para você experimentar. Uma base compl
 Baixe o instalador somente da [página de download do stj-mcp](https://rodneyrinaldi.github.io/stj-agent-mcp-install/) ou da página de [versões](https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases). Qualquer outro endereço não é oficial.
 
 1. Na página, abra a versão mais recente e baixe o arquivo `stj-mcp-setup-<versão>.exe`.
-2. Anote o código SHA-256 que aparece nas notas da mesma versão.
-3. Abra o PowerShell: menu Iniciar, digite PowerShell e tecle Enter.
-4. Vá até a pasta do download e calcule o código do arquivo:
+2. Se o navegador avisar que o arquivo não é baixado com frequência ou pode ser perigoso, o download fica pausado até você confirmar:
+   - **Chrome:** abra os downloads com **Ctrl+J** e, no stj-mcp, clique em **Manter**. Se aparecer, clique também em **Manter assim mesmo**.
+   - **Edge:** abra os downloads com **Ctrl+J**, clique nos três pontos ao lado do stj-mcp e escolha **Manter**. Se aparecer, clique em **Mostrar mais** e em **Manter assim mesmo**.
+
+   Enquanto você não confirma, o arquivo fica na pasta Downloads com um nome provisório, como `Não confirmado 123456.crdownload`, e não pode ser usado.
+3. Anote o código SHA-256 que aparece nas notas da mesma versão.
+4. Abra o PowerShell: menu Iniciar, digite PowerShell e tecle Enter.
+5. Vá até a pasta do download e calcule o código do arquivo:
 
 ```powershell
 cd "$env:USERPROFILE\Downloads"

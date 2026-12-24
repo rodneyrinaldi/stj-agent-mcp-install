@@ -159,6 +159,10 @@ p { margin: 0 0 1em; }
 details { background: var(--superficie); border: 1px solid var(--linha); border-radius: 10px; padding: 0 18px; margin-bottom: 10px; }
 summary { cursor: pointer; padding: 16px 0; font-weight: 600; }
 details p { color: var(--texto-suave); }
+details ul { color: var(--texto-suave); padding-left: 20px; margin: 0 0 1em; }
+details li { margin-bottom: 6px; }
+details code, kbd { font-family: ui-monospace, Consolas, monospace; font-size: .88em; }
+kbd { border: 1px solid var(--linha); border-bottom-width: 2px; border-radius: 5px; padding: 1px 6px; background: var(--fundo-alt); color: var(--texto); }
 
 /* Rodapé */
 .rodape { border-top: 1px solid var(--linha); padding: 32px 0 40px; font-size: .9rem; color: var(--texto-suave); }
