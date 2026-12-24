@@ -19,11 +19,15 @@ $permitidos = @(
     '.githooks/pre-commit', '.githooks/pre-push'
     '.github/ISSUE_TEMPLATE/problema.yml', '.github/workflows/pages.yml', '.github/workflows/verificar.yml'
     'site/estilo.css', 'site/index.html', 'site/pagina.js'
-    'site/thumbnail.jpg'
+    'site/fontes/LICENCAS.txt', 'site/stj-mcp.png', 'site/thumbnail.jpg'
+    'site/fontes/manrope-400.woff2', 'site/fontes/manrope-700.woff2', 'site/fontes/nunito-sans-400.woff2', 'site/fontes/nunito-sans-600.woff2'
     'scripts/gerar-thumbnail.ps1', 'scripts/publicar.ps1', 'scripts/thumbnail.html', 'scripts/verificar.ps1'
 )
 # Únicos binários aceitos, também sujeitos ao limite de tamanho.
-$binariosPermitidos = @('site/thumbnail.jpg')
+$binariosPermitidos = @(
+    'site/stj-mcp.png', 'site/thumbnail.jpg'
+    'site/fontes/manrope-400.woff2', 'site/fontes/manrope-700.woff2', 'site/fontes/nunito-sans-400.woff2', 'site/fontes/nunito-sans-600.woff2'
+)
 $padraoNotas = '^notas/v\d+\.\d+\.\d+\.md$'
 $tamanhoMaximo = 100KB
 

@@ -41,7 +41,9 @@ Publicar é definitivo: os arquivos e a tag não podem mais ser trocados.
 A página fica em `site/` e é publicada pelo workflow `pagina` a cada push que a
 altere. Ela consulta a versão mais recente no GitHub e mostra o link e o SHA-256
 dela; se a consulta falhar, mostra os dados fixos do `site/index.html`. Ao publicar
-uma versão nova, atualize esses dados fixos (versão, tamanho, data, SHA-256 e link).
+uma versão nova, atualize esses dados fixos (versão, tamanho, SHA-256, link e comando `Get-FileHash`).
+A logo e as fontes vêm da identidade do stj-mcp; as licenças das fontes estão em
+`site/fontes/LICENCAS.txt`.
 
 A imagem de prévia (`site/thumbnail.jpg`, usada ao compartilhar o link) vem de
 `scripts/thumbnail.html`. Depois de alterá-la, gere de novo com
